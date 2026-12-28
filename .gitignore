@@ -1,0 +1,38 @@
+# Dependências
+node_modules/
+
+# Build
+out/
+dist/
+*.tgz
+*.tsbuildinfo
+
+# Variáveis de ambiente (podem conter segredos)
+.env
+.env.*
+!.env.example
+
+# Banco do OAuth
+*.sqlite
+*.sqlite-*
+
+# Logs
+logs/
+*.log
+
+# Cobertura de testes
+coverage/
+*.lcov
+
+# Caches
+.cache/
+.eslintcache
+
+# Configurações locais de ferramentas e editores
+.claude/settings.local.json
+.idea/
+.vscode/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
